@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<StudentParliament>
+  <Faculty name="ФРЕКС">
+    <Member 
+      FullName="Коваль Олена" 
+      Department="Кафедра ФЕ" 
+      Speciality="Прикладна фізика та наноматеріали" 
+      EventTime="09:30-12:00" />
+
+    <Member 
+      FullName="Сирко Ірина" 
+      Department="Кафедра КІ" 
+      Speciality="Комп’ютерна інженерія" 
+      EventTime="13:30-17:00" />
+  </Faculty>
+
+  <Faculty name="ФКНК">
+    <Member 
+      FullName="Бирак Роман Ярославович" 
+      Department="Кафедра ТТП" 
+      Speciality="Комп'ютерні науки" 
+      EventTime="13:00-14:30"/>
+
+    <Member 
+      FullName="Сорокін Даніїл Констянтинович" 
+      Speciality="Інженерія програмного забезпечення" 
+      EventTime="10:00-11:00"/>
+  </Faculty>
+  
+  <Faculty name="Економічний Факультет">
+    <Member 
+      FullName="Коваленко Олена," 
+      Department="Кафедра Економіки," 
+      Speciality="Маркетинг" 
+      EventTime="09:00-18:00" />
+  </Faculty>
+
+  <Faculty name="Хім">
+    <Member 
+      FullName="Петруньок Тетяна" 
+      Department="Кафедра АХ" 
+      Speciality="Хімія" 
+      EventTime="12:30-16:00" />
+  </Faculty>
+</StudentParliament>

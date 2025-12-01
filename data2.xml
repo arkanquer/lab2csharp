@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<StudentParliament>
+  <Faculty name="ФРЕКС">
+    <Member 
+      FullName="Коваль Олена" 
+      Department="Кафедра ФЕ" 
+      Speciality="Прикладна фізика та наноматеріали" 
+      EventTime="09:30-12:00" />
+
+    <Member 
+      FullName="Сирко Ірина" 
+      Department="Кафедра КІ" 
+      Speciality="Комп’ютерна інженерія" 
+      EventTime="13:30-17:00" />
+  </Faculty>
+</StudentParliament>

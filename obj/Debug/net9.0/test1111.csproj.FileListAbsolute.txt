@@ -1,0 +1,14 @@
+/Users/yaroslavbyrak/test1111/bin/Debug/net9.0/test1111
+/Users/yaroslavbyrak/test1111/bin/Debug/net9.0/test1111.deps.json
+/Users/yaroslavbyrak/test1111/bin/Debug/net9.0/test1111.runtimeconfig.json
+/Users/yaroslavbyrak/test1111/bin/Debug/net9.0/test1111.dll
+/Users/yaroslavbyrak/test1111/bin/Debug/net9.0/test1111.pdb
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.AssemblyInfoInputs.cache
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.AssemblyInfo.cs
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.csproj.CoreCompileInputs.cache
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.dll
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/refint/test1111.dll
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.pdb
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/test1111.genruntimeconfig.cache
+/Users/yaroslavbyrak/test1111/obj/Debug/net9.0/ref/test1111.dll
